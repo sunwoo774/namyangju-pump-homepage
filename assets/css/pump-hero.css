@@ -1,0 +1,83 @@
+/* 펌프히어로 공통 화면 (홍천과 같은 구성, 색은 지역 regional.css를 따름) */
+/* Motion owns disclosure height; no competing legacy entrance animations. */
+.hub-reveal,details[open]>div{animation:none!important}.hub-card,.hub-case img{transition:none!important}
+.hub-card:hover{box-shadow:none!important;transform:none!important}.hub-case:hover img{transform:none}
+.hub-button,.hub-mini>summary{transition:background-color .16s ease!important}.hub-button:hover,.hub-button:active{transform:none!important}
+.hub-mini>summary:after,.hub-fold>summary:after{transition:transform .22s ease}.hub-mini[open]>summary:after,.hub-fold[open]>summary:after{transform:rotate(90deg)}
+.hero-media video{display:block!important}.hero-media>img{display:none!important}
+@media(prefers-reduced-motion:reduce){.hub-button,.hub-mini>summary,.hub-mini>summary:after,.hub-fold>summary:after{transition:none!important}}
+#cases>.hub-wrap>.hub-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+#cases .hub-case>img{height:auto;aspect-ratio:4/3;object-fit:cover}#cases .hub-card{border-top:3px solid var(--region-secondary,#48654b);box-shadow:none}
+.hub-card-links a{min-height:44px;align-items:center}
+@media(max-width:640px){#cases>.hub-wrap>.hub-grid{display:grid!important;grid-template-columns:1fr!important;grid-auto-flow:row!important;grid-auto-columns:auto!important;overflow:visible!important}#cases .hub-case>img{height:auto!important;max-height:280px}#cases .hub-section-heading:after{content:none!important}.hc-field-strip{gap:10px}.hc-field-strip img{aspect-ratio:3/2}}
+/* 지역 작업 기록 표시 (2026-12-13) */
+.hc-local-proof{margin:18px 0 6px;padding:16px 18px;border:1px solid var(--region-border,#d6e3da);background:var(--region-soft,#f3f8f4);border-radius:14px;max-width:620px}
+.hc-local-proof-title{font-size:13px;font-weight:700;color:var(--region-primary,#234a39);margin:0 0 10px}
+.hc-local-proof ul{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.hc-local-proof li{font-size:14px;font-weight:650;color:var(--region-text,#23354d);background:#fff;border:1px solid var(--region-border,#d6e3da);border-radius:999px;padding:5px 12px}
+.hc-local-proof-note{font-size:13px;color:#5b6b62;margin:10px 0 0;line-height:1.7;word-break:keep-all}
+.hc-local-proof-note a{color:var(--region-primary,#234a39);font-weight:650;text-decoration:underline;text-underline-offset:3px}
+.hc-worklog{list-style:none;margin:0;padding:0;border-top:1px solid #e4e7ec;max-width:880px}
+.hc-worklog li{display:grid;grid-template-columns:72px 150px 1fr;gap:12px;align-items:baseline;padding:14px 4px;border-bottom:1px solid #e4e7ec;font-size:15px;line-height:1.7;word-break:keep-all}
+.hc-worklog .hc-when{font-size:13px;color:#7a8089;font-variant-numeric:tabular-nums}
+.hc-worklog strong{color:var(--region-primary,#234a39)}
+.hc-done{margin-left:auto;margin-right:8px;font-size:11px;font-weight:700;color:#fff;background:var(--region-primary,#234a39);border-radius:999px;padding:2px 8px;white-space:nowrap}
+.hc-done-where{font-weight:650;color:var(--region-primary,#234a39)!important}
+@media(max-width:640px){.hc-worklog li{grid-template-columns:58px 1fr;gap:4px 10px}.hc-worklog li>span:last-child{grid-column:2}.hc-local-proof{padding:14px}.hc-local-proof li{font-size:13px;padding:4px 10px}.hc-done{font-size:10px;padding:2px 6px}}
+/* 펌프히어로 브랜드 (2026-12-13) */
+.hc-brand{display:flex;align-items:center;gap:8px}.hc-brand-mark{width:46px;height:auto;flex:none}.hc-brand-text{display:flex;flex-direction:column}
+.hc-why{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:start}.hc-why-figure img{width:100%;height:auto}
+.hc-why-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hc-why-list li{background:#fff;border:1px solid #e4e7ec;border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:6px;word-break:keep-all}
+.hc-why-list strong{color:var(--region-primary,#234a39);font-size:17px}.hc-why-list span{font-size:14px;line-height:1.8;color:#5b6168}.hc-why-list .hub-link{margin-top:4px}
+@media(max-width:900px){.hc-why{grid-template-columns:1fr;gap:16px}.hc-why-figure{max-width:220px;margin:0 auto}.hc-why-list{grid-template-columns:1fr}}
+@media(max-width:640px){.hc-brand-mark{width:38px}.hc-why-figure{max-width:170px}.hc-why-list li{padding:14px 16px}.hc-why-list strong{font-size:16px}}
+/* 첫 화면 강한 한마디 (2026-12-15) */
+.hub-hero-simple h1.hc-hook{font-size:clamp(34px,5.2vw,58px)!important;line-height:1.22!important;font-weight:850;letter-spacing:-.05em;color:#17202a;word-break:keep-all}
+.hc-hook-kw{display:block;font-size:.36em;font-weight:700;letter-spacing:-.01em;color:var(--region-primary,#234a39);margin-bottom:10px}
+.hc-hook-hero{color:#e8581a;background:linear-gradient(transparent 68%,#ffe3cf 68%);padding:0 2px}
+.hc-hook-lead{font-weight:600;color:#2b333b!important}
+.hc-promise{list-style:none;margin:18px 0 4px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:760px}
+.hc-promise li{background:#fff;border:2px solid #f1c9ad;border-radius:14px;padding:12px 14px;font-size:13px;line-height:1.6;color:#4d565f;word-break:keep-all}
+.hc-promise b{display:block;font-size:17px;color:#d14d12;margin-bottom:2px}
+@media(max-width:640px){.hub-hero-simple h1.hc-hook{font-size:32px!important}.hc-promise{grid-template-columns:1fr;gap:8px}.hc-promise li{padding:10px 12px;display:flex;gap:10px;align-items:baseline}.hc-promise b{font-size:15px;margin:0;white-space:nowrap}}
+/* 10칸 정리 (2026-12-15) */
+.hc-sub{font-size:20px;font-weight:750;color:#17202a;margin:36px 0 8px;letter-spacing:-.02em}
+.hc-guides{margin-top:24px;padding:16px 18px;border:1px solid #e4e7ec;border-radius:14px;background:#fff}
+.hc-guides-title{font-weight:700;color:var(--region-primary,#234a39);margin:0 0 8px}
+.hc-guides ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 18px}
+.hc-guides li{font-size:14px;word-break:keep-all}
+.hc-local-work .hub-intro{margin-bottom:12px}
+.hc-blog-more{margin-top:14px;font-size:14px;line-height:2;word-break:keep-all}
+.hc-steps{list-style:none;counter-reset:s;margin:0 0 8px;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.hc-steps li{counter-increment:s;background:#f6f8f7;border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:4px;word-break:keep-all}
+.hc-steps li::before{content:counter(s,decimal-leading-zero);font-weight:800;color:#e8581a;font-size:14px}
+.hc-steps strong{font-size:15px;color:#17202a}.hc-steps span{font-size:13px;line-height:1.7;color:#5b6168}
+#section-service{margin-top:20px}
+@media(max-width:900px){.hc-steps{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.hc-guides ul{grid-template-columns:1fr}.hc-steps{grid-template-columns:1fr}.hc-steps li{flex-direction:row;flex-wrap:wrap;gap:4px 10px;padding:12px 14px}.hc-steps span{flex-basis:100%}.hc-sub{font-size:18px;margin-top:28px}}
+/* 물 안 나옴 30초 자가진단 영상 (2026-12-15) */
+.hc-selfcheck[open]{grid-column:1/-1}
+.hc-video-badge{display:inline-block;margin-left:6px;font-size:11px;font-weight:700;color:#fff;background:#e8581a;border-radius:999px;padding:2px 8px;vertical-align:middle;white-space:nowrap}
+.hc-selfcheck-body{display:grid;grid-template-columns:240px 1fr;gap:20px;align-items:start;margin:6px 0 16px}
+.hc-selfcheck-video{width:100%;height:auto;aspect-ratio:9/16;border-radius:14px;background:#111;display:block}
+.hc-selfcheck-title{font-size:18px;font-weight:800;color:#17202a;margin:0}
+.hc-selfcheck-sub{font-size:13px;color:#5b6168;margin:2px 0 10px}
+.hc-selfcheck-steps{margin:0;padding:0;list-style:none;counter-reset:c;display:flex;flex-direction:column;gap:8px}
+.hc-selfcheck-steps li{counter-increment:c;position:relative;padding:10px 12px 10px 40px;background:#fff7f2;border:1px solid #f6d8c4;border-radius:12px;font-size:14px;line-height:1.7;color:#4d565f;word-break:keep-all}
+.hc-selfcheck-steps li::before{content:counter(c);position:absolute;left:12px;top:10px;width:20px;height:20px;border-radius:50%;background:#e8581a;color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center}
+.hc-selfcheck-steps b{display:block;color:#17202a}
+.hc-selfcheck-warn{margin:10px 0;font-size:13px;font-weight:600;color:#b42318}
+@media(max-width:640px){.hc-selfcheck-body{grid-template-columns:1fr}.hc-selfcheck-video{max-width:260px;margin:0 auto}}
+
+/* 출장비와 점검비·작업비 구분 칸 (2026-12-16) */
+.hc-cost-kinds{margin-top:8px}
+.hc-cost-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.hc-cost-card{background:#fff;border:1px solid #e4e7ec;border-radius:16px;padding:18px 20px;word-break:keep-all}
+.hc-cost-card p{margin:0;font-size:14px;line-height:1.75;color:#4d565f}
+.hc-cost-card p+p{margin-top:6px}
+.hc-cost-label{font-weight:700;color:#5b6168!important}
+.hc-cost-formula{font-size:22px!important;font-weight:850;color:#17202a!important;margin:6px 0 8px!important;letter-spacing:-.03em}
+.hc-cost-formula span{color:#e8581a}
+.hc-cost-small{font-size:13px!important;color:#6b7280!important}
+@media(max-width:900px){.hc-cost-grid{grid-template-columns:1fr}}
